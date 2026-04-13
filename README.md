@@ -2,19 +2,24 @@
 
 My first medical imaging learning repository.
 
-This repo is the starting point of my journey into:
-- medical imaging
-- reproducible ML workflows
-- PyTorch-based experimentation
-- research-oriented project structure
+This repo documents my step-by-step journey toward reproducible, research-oriented machine learning workflows for biomedical and medical imaging projects.
 
-## Current stage
-Project setup and first Python script.
+## Current goals
+- learn clean project structure
+- use Git and GitHub properly
+- build small baseline experiments
+- move gradually toward medical imaging datasets
 
-## Environment
-- Python 3.13
-- VS Code
-- virtual environment: `.venv`
+## Project structure
 
-## Goal
-Build clean, understandable medical imaging baselines step by step.
+```text
+medimg-baselines/
+├── README.md
+├── .gitignore
+├── requirements.txt
+├── outputs/
+│   └── figures/
+└── src/
+    ├── main.py
+    └── experiments/
+        └── breast_cancer_baseline.py
